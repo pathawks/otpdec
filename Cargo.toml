@@ -1,12 +1,11 @@
 [package]
 name = "otpdec"
 version = "0.1.0"
-edition = "2021"
+edition = "2024"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-data-encoding = "2.2.3"
-hex = "0.4.3"
-hmac = "0.12.1"
-sha1 = "0.10.5"
+data-encoding = "2.11"
+hmac = "0.13"
+sha1 = "0.11"
